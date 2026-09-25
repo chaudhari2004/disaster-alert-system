@@ -1,106 +1,246 @@
 <div align="center">
 
 # 🚨 DisAlert
+
 ### Smart Disaster Alert & Emergency Response System
 
-<img src="https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge&logo=amazonaws"/>
-<img src="https://img.shields.io/badge/Python-Backend-blue?style=for-the-badge&logo=python"/>
-<img src="https://img.shields.io/badge/Flask-WebApp-black?style=for-the-badge&logo=flask"/>
-<img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge"/>
+**A cloud-based emergency communication platform powered by Python, Flask & AWS**
 
 <br>
 
-☁️ Real-Time Alerts • 🆘 SOS Requests • ⚡ Serverless Automation • 📊 Monitoring
+<a href="https://lnkd.in/p/d6dU4bPC">
+  <img src="https://img.shields.io/badge/▶%20WATCH%20PROJECT%20DEMO-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Watch Project Demo"/>
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-Web%20Application-000000?style=flat-square&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-Cloud-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS%20Lambda-Serverless-FF9900?style=flat-square&logo=awslambda&logoColor=white"/>
+<img src="https://img.shields.io/badge/DynamoDB-Database-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/S3-Storage-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
+<img src="https://img.shields.io/badge/SNS-Notifications-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/CloudWatch-Monitoring-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white"/>
+
+<br><br>
+
+**Real-Time Alerts** • **SOS Requests** • **Serverless Automation** • **Cloud Monitoring**
 
 </div>
 
 ---
 
-# ✨ About The Project
+## 📌 About DisAlert
 
-DisAlert is a cloud-based disaster alert and emergency response platform developed using **Python, Flask, and AWS Services**.
+**DisAlert** is a cloud-based disaster alert and emergency response system designed to facilitate rapid communication during emergency situations.
 
-The system helps users receive instant disaster alerts and send emergency SOS requests during critical situations such as:
+The application combines a **Python/Flask web application** with multiple **AWS cloud services** to provide:
 
-- 🌊 Floods
-- 🌍 Earthquakes
-- 🔥 Fires
-- 🌪️ Natural Disasters
-- 🚨 Emergency Situations
+- 🚨 Real-time disaster notifications
+- 🆘 Emergency SOS requests
+- ☁️ Cloud-based data management
+- ⚡ Event-driven serverless automation
+- 📊 Monitoring and logging
 
-The project demonstrates practical implementation of:
-
-✅ AWS Cloud Services  
-✅ Real-Time Alert Systems  
-✅ Serverless Architecture  
-✅ Python Web Development  
-✅ Emergency Communication Automation  
-✅ Cloud Monitoring  
+The project demonstrates how cloud technologies can be integrated to build a scalable and automated emergency-response platform.
 
 ---
 
-# 🚀 Key Features
-
-## 🚨 Real-Time Disaster Alerts
-- Instant emergency notifications
-- Fast disaster communication
-- Alert broadcasting system
-
-## 🆘 SOS Emergency Module
-- Submit emergency SOS requests
-- Quick emergency support
-- Centralized response system
-
-## ☁️ AWS Cloud Integration
-- AWS SNS notifications
-- DynamoDB cloud database
-- AWS S3 storage
-- AWS Lambda automation
-
-## 📊 Monitoring Dashboard
-- User-friendly interface
-- Emergency activity monitoring
-- Cloud-based management
-
----
-
-# ☁️ AWS Services Used
-
-| AWS Service | Purpose |
-|-------------|---------|
-| 📢 AWS SNS | Emergency Notifications |
-| 🗄️ DynamoDB | Cloud Database |
-| 📦 AWS S3 | File Storage |
-| ⚡ AWS Lambda | Serverless Automation |
-| 📊 CloudWatch | Monitoring & Logs |
-| 🔐 AWS IAM | Access Management |
-
----
-
-# ⚙️ Technologies & Tools
+## 🎥 Project Demo
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,flask,aws,html,css,github,vscode" />
+### See DisAlert in Action
+
+<a href="https://lnkd.in/p/d6dU4bPC">
+
+<img src="https://img.shields.io/badge/▶%20WATCH%20FULL%20PROJECT%20VIDEO-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+
+</a>
+
+<br><br>
+
+*The demo showcases the application interface, disaster alerts, SOS functionality, AWS integration and overall system workflow.*
 
 </div>
 
 ---
 
-# 🏗️ System Workflow
+## ✨ Key Features
+
+<table>
+<tr>
+<td width="50%">
+
+### 🚨 Real-Time Alerts
+
+- Emergency notifications
+- Disaster alert broadcasting
+- Fast communication workflow
+- AWS SNS integration
+
+</td>
+
+<td width="50%">
+
+### 🆘 Emergency SOS
+
+- Submit emergency requests
+- Store emergency information
+- Centralized response management
+- Cloud-based data storage
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### ☁️ AWS Integration
+
+- Amazon S3
+- Amazon DynamoDB
+- AWS Lambda
+- Amazon SNS
+
+</td>
+
+<td width="50%">
+
+### 📊 Monitoring
+
+- CloudWatch monitoring
+- Application logging
+- Emergency activity tracking
+- Operational visibility
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏗️ System Architecture
+
+<div align="center">
 
 ```text
-User → Flask Web App → AWS Services
+                         ┌─────────────────┐
+                         │      USER       │
+                         └────────┬────────┘
+                                  │
+                                  ▼
+                    ┌─────────────────────────┐
+                    │    FLASK WEB APP        │
+                    │   Python Backend        │
+                    └────────────┬────────────┘
+                                 │
+              ┌──────────────────┼──────────────────┐
+              │                  │                  │
+              ▼                  ▼                  ▼
+       ┌────────────┐     ┌────────────┐     ┌────────────┐
+       │    SNS     │     │  DynamoDB  │     │     S3     │
+       │  Alerts    │     │ Emergency  │     │  Storage   │
+       │            │     │    Data    │     │            │
+       └────────────┘     └────────────┘     └─────┬──────┘
+                                                    │
+                                                    ▼
+                                           ┌────────────────┐
+                                           │  S3 Event      │
+                                           │   Trigger      │
+                                           └───────┬────────┘
+                                                   │
+                                                   ▼
+                                           ┌────────────────┐
+                                           │ AWS LAMBDA     │
+                                           │ Automation     │
+                                           └───────┬────────┘
+                                                   │
+                                                   ▼
+                                           ┌────────────────┐
+                                           │  CloudWatch    │
+                                           │ Monitoring     │
+                                           └────────────────┘
+```
 
-Flask → SNS → Disaster Alerts
-Flask → DynamoDB → Emergency Data
-Flask → S3 → Cloud Storage
-S3 Events → Lambda → Automation
+</div>
+
+---
+
+## ☁️ AWS Services
+
+| Service | Purpose |
+|:---:|---|
+| 📢 **Amazon SNS** | Emergency and disaster notifications |
+| 🗄️ **Amazon DynamoDB** | Emergency data storage |
+| 📦 **Amazon S3** | Cloud file/object storage |
+| ⚡ **AWS Lambda** | Event-driven serverless automation |
+| 📊 **Amazon CloudWatch** | Monitoring and logging |
+| 🔐 **AWS IAM** | Access and permission management |
+
+---
+
+## 🔄 Event-Driven Workflow
+
+```text
+User Action
+    │
+    ▼
+Flask Application
+    │
+    ├──────────────► SNS ─────────────► Emergency Alert
+    │
+    ├──────────────► DynamoDB ────────► Emergency Data
+    │
+    └──────────────► S3
+                         │
+                         ▼
+                    S3 Event
+                         │
+                         ▼
+                      Lambda
+                         │
+                         ▼
+                    Automation
+                         │
+                         ▼
+                    CloudWatch
 ```
 
 ---
 
-# 📂 Project Structure
+## 🛠️ Technology Stack
+
+<div align="center">
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=python,flask" />
+
+<br><br>
+
+### Cloud & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=aws" />
+
+<br><br>
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css" />
+
+<br><br>
+
+### Development
+
+<img src="https://skillicons.dev/icons?i=github,vscode" />
+
+</div>
+
+---
+
+## 📂 Project Structure
 
 ```text
 DisAlert/
@@ -124,32 +264,45 @@ DisAlert/
 │
 ├── app.py
 ├── main.py
+├── requirements.txt
 └── README.md
 ```
 
 ---
 
-# ⚙️ Installation & Setup
+## ⚙️ Installation
 
-## 📥 Clone Repository
+### 1️⃣ Clone Repository
 
 ```bash
 git clone https://github.com/chaudhari2004/disaster-alert-system.git
 ```
 
-## 📂 Move To Project Folder
+### 2️⃣ Navigate to Project
 
 ```bash
 cd disaster-alert-system
 ```
 
-## 📦 Install Dependencies
+### 3️⃣ Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## ▶️ Run Application
+### 4️⃣ Configure AWS
+
+Configure the required AWS credentials and IAM permissions for:
+
+```text
+Amazon S3
+Amazon SNS
+Amazon DynamoDB
+AWS Lambda
+Amazon CloudWatch
+```
+
+### 5️⃣ Run Application
 
 ```bash
 python app.py
@@ -157,67 +310,141 @@ python app.py
 
 ---
 
-# 🚀 Skills Demonstrated
+## 🔐 Security Considerations
 
-✔ AWS Cloud Integration  
-✔ Python Backend Development  
-✔ Serverless Architecture  
-✔ Emergency Automation  
-✔ Real-Time Alert System  
-✔ Cloud Database Management  
-✔ Monitoring & Logging  
+The application uses **AWS IAM** to manage access permissions for cloud resources.
 
----
+For production deployment:
 
-# 📸 Project Highlights
-
-🚨 Real-Time Disaster Alerts  
-🆘 Emergency SOS Requests  
-☁️ AWS Cloud Integration  
-⚡ Event-Driven Automation  
-📊 Monitoring Dashboard  
-🔐 Secure Cloud Architecture  
+- Store credentials securely using environment variables or AWS IAM roles.
+- Follow the principle of least privilege.
+- Avoid committing AWS credentials to GitHub.
+- Configure appropriate access policies for each AWS service.
 
 ---
 
-# 👨‍💻 Developed By
+## 📊 Skills Demonstrated
 
-## Vivek Chaudhari
+<div align="center">
 
-🎓 B.Tech — Computer Science & Engineering (Data Science)
+| Area | Technologies / Concepts |
+|---|---|
+| **Programming** | Python |
+| **Web Development** | Flask, HTML, CSS |
+| **Cloud** | AWS |
+| **Database** | DynamoDB |
+| **Storage** | Amazon S3 |
+| **Notifications** | Amazon SNS |
+| **Serverless** | AWS Lambda |
+| **Monitoring** | CloudWatch |
+| **Security** | AWS IAM |
+| **Architecture** | Event-Driven & Serverless |
+
+</div>
+
+---
+
+## 🎯 Project Highlights
+
+> **Cloud-Native Architecture**  
+> Integrated multiple AWS services to build a cloud-based emergency response platform.
+
+> **Serverless Automation**  
+> Used AWS Lambda to process events and automate cloud workflows.
+
+> **Real-Time Communication**  
+> Implemented AWS SNS for emergency notification delivery.
+
+> **Cloud Data Management**  
+> Used DynamoDB and S3 for scalable cloud-based data and storage requirements.
+
+> **Monitoring & Observability**  
+> Integrated CloudWatch for application monitoring and logging.
+
+---
+
+## 📸 Project Showcase
+
+<div align="center">
+
+### 🚨 Disaster Alerts
+
+**Real-time emergency communication and alert management**
+
+<br>
+
+### 🆘 Emergency SOS
+
+**Submit and manage emergency assistance requests**
+
+<br>
+
+### ☁️ AWS Cloud
+
+**Serverless cloud services powering the application**
+
+<br>
+
+### 📊 Monitoring
+
+**Cloud-based monitoring and operational visibility**
+
+</div>
+
+---
+
+## 🚀 Future Enhancements
+
+Potential future improvements include:
+
+- Integration with external disaster APIs
+- GPS-based emergency location tracking
+- SMS and email notification channels
+- AI-based disaster severity classification
+- Mobile application support
+- Multi-region cloud deployment
+- Advanced analytics dashboard
+
+---
+
+## 👨‍💻 Developer
+
+<div align="center">
+
+### Vivek Chaudhari
+
+**B.Tech — Computer Science & Engineering (Data Science)**
 
 📍 Pune, Maharashtra, India
 
----
+<br>
 
-# 🌐 Connect With Me
+<a href="mailto:chaudharivivek2004@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-📧 Email: chaudharivivek2004@gmail.com  
+<a href="https://linkedin.com/in/vivek-chaudhari-a033b6259">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-💼 LinkedIn:  
-https://linkedin.com/in/vivek-chaudhari-a033b6259
+<a href="https://github.com/chaudhari2004">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-💻 GitHub:  
-https://github.com/chaudhari2004
+</div>
 
 ---
 
 <div align="center">
 
-# ⭐ Support This Project
+## 🚨 DisAlert
 
-If you like this project:
+### *Technology Empowering Faster Emergency Response*
 
-⭐ Star this repository  
-🍴 Fork this repository  
-📩 Connect with me  
+**Built with Python • Flask • AWS**
 
----
+<br>
 
-# 🚨 DisAlert
-
-### “Technology Empowering Faster Emergency Response”
-
-💙 Built with Python & AWS Cloud
+⭐ **If you find this project useful, consider starring the repository.**
 
 </div>
